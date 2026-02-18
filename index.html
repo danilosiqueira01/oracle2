@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistente Virtual Profissional</title>
+
+    <!-- Google Fonts: Inter for a clean, modern look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Marked.js for Markdown parsing -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar (kept for chat functionality but styled to match) -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2 style="color: #660099;">Oraculo</h2>
+                <button class="new-chat-btn" id="new-chat-btn" aria-label="Novo Chat">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                    </svg>
+                </button>
+            </div>
+            <nav class="history-list" id="history-list">
+                <div class="history-item active">
+                    <span class="history-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg></span>
+                    <span class="history-text">Nova Conversa</span>
+                </div>
+            </nav>
+            <!-- User Profile Removed -->
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Reference Header Replica -->
+            <header class="vivo-header">
+                <div class="top-bar centered">
+                    <img src="https://gsobmidia.com.br/uploads/lojas/998/vivo-logo-5_1705942366.png" alt="Vivo Logo"
+                        class="vivo-logo-img">
+                </div>
+            </header>
+
+            <!-- Chat Area -->
+            <div class="chat-area" id="chat-area">
+                <!-- Welcome Message -->
+                <div class="message bot">
+                    <div class="message-content">
+                        <p>Olá, Danilo. Sou seu assistente de engenharia de software e design. Como posso auxiliar no
+                            desenvolvimento do seu projeto hoje?</p>
+                    </div>
+                    <div class="message-time">Agora</div>
+                </div>
+
+                <!-- Example User Message -->
+                <!-- Use JS to append messages here -->
+            </div>
+
+            <!-- Typing Indicator (Hidden by default) -->
+            <div class="typing-indicator-container" id="typing-indicator" style="display: none;">
+                <div class="typing-indicator">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <span class="typing-text">Processando...</span>
+            </div>
+
+            <!-- Quick Replies Removed -->
+
+            <!-- Input Area -->
+            <div class="input-area-container">
+                <form class="input-form" id="chat-form">
+                    <div class="input-wrapper">
+                        <input type="text" id="user-input" placeholder="Digite sua mensagem..." autocomplete="off">
+                        <button type="submit" class="send-btn" aria-label="Enviar">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+                <div class="input-footer">
+                    <p>Pressione Enter para enviar</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
